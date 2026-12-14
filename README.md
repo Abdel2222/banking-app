@@ -205,5 +205,5 @@ banking-app/
 ## Author
 
 **Abdelbaki Bendahou**: Full-stack developer (Java / Spring Boot / Angular), Brussels
-- LinkedIn: [your-linkedin-url](https://www.linkedin.com/)
+- LinkedIn: [[your-linkedin-url](https://www.linkedin.com/)](https://www.linkedin.com/in/abdelbaki-bendahou-30b954254/)
 - GitHub: [Abdel2222](https://github.com/Abdel2222)
